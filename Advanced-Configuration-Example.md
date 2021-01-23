@@ -75,7 +75,14 @@ RankName:
 ```
 ***
 
-## How to add lore to the ranksgui
+# How to add lore to the ranksgui
+
+![](https://i.imgur.com/rlLlcrp.png)
+
+To understand the `offset` in the following explanation, I've posted the image above showing which number refers to what inventory slot.
+
+`offset` will begin on the slot/number you specify.
+
 ### 1. In the `locale`
 Go to your **translation file** (`en.yml` by default) and scroll down to `line 41` and under each section (`complete`, `current` and `incomplete`) add under `name` **on the same level of indentation** the text `lore:`
 
@@ -102,7 +109,7 @@ It should look like this:
       material: BLACK_STAINED_GLASS_PANE
       name: ' '
 ```
-### 2. In the Rankups.yml.
+### 2. In the `Rankups.yml`.
 This is usually the preferred method but a bit more effort goes into it as well.
 
 Go to your Rankups.yml, and add the following to __**each**__ rank:
@@ -135,5 +142,4 @@ RankName:
         name: ' '
 ```
 ### Customize your Ranksgui!
-- Make `material` for `incomplete`, `current` and `complete` the same material but different for each rank so when you open the GUI each rank has its own item. **materials must match the SPIGOT ENUM!**
-<https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html>
+- Make `material` for `incomplete`, `current` and `complete` the same material but different for each rank so when you open the GUI each rank has its own item. materials must match the **[Spigot ENUM](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)**
