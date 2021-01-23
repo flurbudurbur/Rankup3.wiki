@@ -1,1 +1,1 @@
-**[Advanced Configuration Example](https://github.com/flurbudurbur/Rankup3/wiki/Advanced-Configuration-Example)**
+[Advanced Configuration Example](https://github.com/flurbudurbur/Rankup3/wiki/Advanced-Configuration-Example)
