@@ -76,7 +76,7 @@ RankName:
 ***
 
 ## How to add lore to the ranksgui
-1. In the `locale`
+### 1. In the `locale`
 Go to your **translation file** (`en.yml` by default) and scroll down to `line 41` and under each section (`complete`, `current` and `incomplete`) add under `name` **on the same level of indentation** the text `lore:`
 
 It should look like this:
@@ -102,7 +102,7 @@ It should look like this:
       material: BLACK_STAINED_GLASS_PANE
       name: ' '
 ```
-2. In the Rankups.yml.
+### 2. In the Rankups.yml.
 This is usually the preferred method but a bit more effort goes into it as well.
 
 Go to your Rankups.yml, and add the following to __**each**__ rank:
