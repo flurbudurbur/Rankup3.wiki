@@ -4,11 +4,11 @@
 
 ### [Configuration Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example)
 
+### [List of Requirements](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements)
+
 ### [Advanced Configuration Example](https://github.com/flurbudurbur/Rankup3/wiki/Advanced-Configuration-Example)
 -  [How to implement CUSTOM requirements](https://github.com/flurbudurbur/Rankup3/wiki/Advanced-Configuration-Example#how-to-implement-custom-requirements)
 -  [How to add lore to the ranksGUI](https://github.com/flurbudurbur/Rankup3/wiki/Advanced-Configuration-Example#how-to-add-lore-to-the-ranksgui)
-
-### [List of Requirements](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements)
 
 ### [Config Placeholders](https://github.com/okx-code/Rankup3/wiki/Config-Placeholders)
 
