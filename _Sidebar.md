@@ -1,1 +1,3 @@
 [Advanced Configuration Example](https://github.com/flurbudurbur/Rankup3/wiki/Advanced-Configuration-Example)
+- [How to implement CUSTOM requirements](https://github.com/flurbudurbur/Rankup3/wiki/Advanced-Configuration-Example#how-to-implement-custom-requirements)
+- [How to add lore to the ranksGUI](https://github.com/flurbudurbur/Rankup3/wiki/Advanced-Configuration-Example#how-to-add-lore-to-the-ranksgui)
