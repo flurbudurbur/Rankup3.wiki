@@ -11,18 +11,6 @@ What do you want the plugin to actually do?
 
 This is the page where you'll find answers to specific questions about configuring ranks, prestiges, their text, and GUIs.
 
-## Who's that {RANK}!
-
-Customizing your ranks and their appearance in-game has gotten refined and improved within Rankup3's ``/ranks`` interface options: either text or GUI.
-
-Since version 3.10, ranks can be displayed in an Inventory style GUI (previously only text and commands or text and confirmation GUI).
-
-Since version 3.11, ranks have optional ``display-name:`` overrides usable in both text and GUI interface options.
-
-In **[Your First Rank](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#your-first-rank)** you may have named your ranks exactly how you wanted them, but been unable to apply formatting or color codes directly. The rank ``display-name:`` feature is where you can do so and is recommended for providing a unique appearance to ranks, separate from your group/permission manager. This feature does not require a toggle in the configuration to be activated. Instead, you may simply add display-names to your ranks in the rankups.yml and use the {RANK_NAME} placeholder to acquire them in your messages and GUIs. Your last rankup, however, will need a displayname [in the configuration file](https://github.com/okx-code/Rankup3/blob/64dafd2171029df556f279ec46cc062f6974b87e/src/main/resources/config.yml#L96). Any ranks that do not have a displayname provided for the {RANK_NAME} placeholder will default back to their {RANK}. 
-
-Unlike Ranks, Prestiges do not currently support display-names or the GUI list features.
-
 ***
 
 ## How to implement CUSTOM requirements.
