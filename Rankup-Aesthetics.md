@@ -37,9 +37,10 @@ External requirements require a different approach.
 
 `%progress_bar_{FreeRPG_globalLevel}_c:&d|_p:&d|_r:&3|_l:20_m:25000_fullbar:&a&lCompleted!%`
 
-As you can see, instead of using the `{PERCENT_DONE <requirement>}`, you just use the actual placeholder but with `{}` instead of `%%`. Then for the `m:` (maximum) part of the Progress placeholder you put the same number you used for the placeholder requirement.
+As you can see, instead of using the `{PERCENT_DONE <requirement>}`, you just use the actual placeholder but with `{}` instead of `%%`.  
+Then for the `m:` (maximum) part of the Progress placeholder you put the same number you used for the placeholder requirement.
 
-Example:
+###### Example:
 ```yaml
 rankName:
   rank: 'currentRank'
@@ -55,13 +56,12 @@ rankName:
       &4&m+                                       +
 ```
 ### Progress bars with sub-requirements.
-For requirements with sub-requirements simply specify in the Rankup placeholder itself like so:
+For requirements with sub-requirements simply specify in the Rankup placeholder itself like so:  
 
-In this case, the requirement is to kill ender dragons. The amount doesn't matter as it is a percentage.
+`%progress_bar_{PERCENT_DONE mob-kills#ENDER_DRAGON}_c:&d|_p:&d|_r:&3|_l:20_m:100_fullbar:&a&lCompleted!%`  
 
-`%progress_bar_{PERCENT_DONE mob-kills#ENDER_DRAGON}_c:&d|_p:&d|_r:&3|_l:20_m:100_fullbar:&a&lCompleted!%`
-
-Example:
+In this case, the requirement is to kill ender dragons. The amount doesn't matter as it is a percentage.  
+###### Example:
 ```yaml
 rankName:
   rank: 'currentRank'
