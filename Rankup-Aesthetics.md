@@ -1,13 +1,13 @@
 # Progress bars
 ![](https://i.imgur.com/LcHp0Mx.png)
 
-Requirements:
+### Requirements:
 - Have **[PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)** installed.
 - Have the **[Progress](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders#progress)** extension installed.
 ***
-I will not explain how to make your own progress bar. Instead, I will provide you with the link to the **[Progress wiki](https://github.com/aBooDyy/Progress-Expansion)** so you can learn to make your own.
+###### I will not explain how to make your own progress bar. Instead, I will provide you with the link to the **[Progress wiki](https://github.com/aBooDyy/Progress-Expansion)** so you can learn to make your own.
 
-### Important things to note
+### Important Notes:
 - You can't use decimals.
 - As long as you use percentages, the maximum should always be `100`.
 - Placeholder (external) requirements require a different usage.
@@ -15,7 +15,7 @@ I will not explain how to make your own progress bar. Instead, I will provide yo
 - Rankup requirements that require sub-requirements will need their sub-requirements specified.
   - Explanation.
 
-This configuration below is the exact one used which you see in the image above.
+The configuration below was used to produce [the first image on this page](#progress-bars).
 ```yaml
 rankName:
   rank: 'currentRank'
