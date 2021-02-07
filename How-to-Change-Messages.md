@@ -1,6 +1,6 @@
 # As locale files are intended to be mostly static, you should use other solutions for modifying messages in [rankups.yml](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#3-rankup) and [prestiges.yml](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#message-me) whenever possible.
 ## Before Editing Locale Files, you should [review multi-lines in YAML](https://github.com/okx-code/Rankup3/wiki/FAQ#how-do-i-write-multi-line-messages)
-### Rankup Messages are stored in the `/plugins/rankup/locale` directory file [indicated in your config.yml](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/config.yml#L4-L8)
+### The locale file [named in your config.yml](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/config.yml#L4-L8) should be stored in the `/plugins/rankup/locale` directory.
 # Major Sections
 ## 1. `rankup:`  
 This is the part of your locale responsible for the messages sent when using `/ranks` and `/rankup`.    
