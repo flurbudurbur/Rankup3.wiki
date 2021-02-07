@@ -6,12 +6,12 @@
 This is the part of your locale responsible for the messages sent when using `/ranks` and `/rankup`.    
 Since it holds **all** of the subsections and messages used by rankups (the type, not the whole plugin).  
 [This section, its messages and its subsections may also used in rankups.yml by each individual rankup](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#3-rankup).  
-The entire `rankup:` section is [highlighted here](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/locale/en.yml#L2-L80).
+#### The entire `rankup:` section is [highlighted here](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/locale/en.yml#L2-L80).
 ## 2. `prestige:`  
 This is the part of your locale responsible for the messages sent when using `/prestiges` and `/prestige`.    
 Since it holds **all** of the subsections and messages used by prestiges.  
 [This section, its messages and its subsections may also used in prestiges.yml by each individual prestige](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#message-me).  
-The entire `prestige:` section is [highlighted here](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/locale/en.yml#L82-L119).
+#### The entire `prestige:` section is [highlighted here](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/locale/en.yml#L82-L119).
 ***
 #### The remaining sections of the locale are error messages.
 #### They can be defined since they might appear normally during expected use of commands by a player.
