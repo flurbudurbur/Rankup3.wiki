@@ -1,6 +1,5 @@
-# How To Change Messages  
-##### Rankup Messages are stored in the `/plugins/rankup/locale` directory file [indicated in your config.yml](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/config.yml#L4-L8)
 ## Before Editing Locale Files, you should [review the multi-line FAQ](https://github.com/okx-code/Rankup3/wiki/FAQ#how-do-i-write-multi-line-messages)
+##### Rankup Messages are stored in the `/plugins/rankup/locale` directory file [indicated in your config.yml](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/config.yml#L4-L8)
 # Major Sections
 ### These are **2 Major Sections** in the locale file.  
 ## 1. `rankup:`  
