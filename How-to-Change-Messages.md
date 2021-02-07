@@ -13,12 +13,11 @@ Since it holds **all** of the subsections and messages used by prestiges.
 [This section, its messages and its subsections may also used in prestiges.yml by each individual prestige](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#message-me).  
 #### The entire `prestige:` section is [highlighted here](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/locale/en.yml#L82-L119).
 ***
-#### The remaining sections of the locale are error messages.
-#### They can be defined since they might appear normally during expected use of commands by a player.
-##### 3. `not-high-enough:`
-##### 4. `not-in-ladder:`
-##### 5. `invalid-rankup:`
-###### Note about [5. `invalid-rankup:`](#5-invalid-rankup)
+The remaining sections of the locale are error messages.  
+These messages can be defined since they may appear during expected use of commands by a player.  
+3. `not-high-enough:`  
+4. `not-in-ladder:`  
+5. `invalid-rankup:`  
 `NicBOMB > when does invalid-rankup: get sent?`  
 `Okx > it doesn't`  
 `Okx > it used to be used` [for this](https://github.com/okx-code/Rankup3/commit/ae52d94fe8d8ee775a707dc6d9fb108277092e2d#diff-ca8ba6d1c03460c04d7f768a3e583a244301c8c0cde5f9663ed8d8f541ca4aa8R37)  
