@@ -15,12 +15,9 @@ Since it holds **all** of the subsections and messages used by prestiges.
 ***
 #### The remaining sections of the locale are error messages.
 #### They can be defined since they might appear normally during expected use of commands by a player.
-#### 3. `not-high-enough:`
-`"&cYou cannot prestige at your rank!"`
-#### 4. `not-in-ladder:`
-`"&cSorry, but we could not find any rankups for the group(s) you are in. Use /ranks to list the rankups."`
-#### 5. `invalid-rankup:`
-`"&cInvalid rankup defined in config, please check console."`  
+##### 3. `not-high-enough:`
+##### 4. `not-in-ladder:`
+##### 5. `invalid-rankup:`
 ###### Note about [5. `invalid-rankup:`](#5-invalid-rankup)
 `NicBOMB > when does invalid-rankup: get sent?`  
 `Okx > it doesn't`  
