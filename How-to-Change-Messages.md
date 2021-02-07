@@ -7,7 +7,7 @@ This is the part of your locale responsible for the messages sent when using `/r
 Since it holds **all** of the subsections and messages used by rankups (the type, not the whole plugin).  
 [This section, its messages and its subsections may also used in rankups.yml by each individual rankup](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#3-rankup).
 ## 2. `prestige:`  
-This is the part of your locale responsible for the messages sent when using `/ranks` and `/rankup`.    
+This is the part of your locale responsible for the messages sent when using `/prestiges` and `/prestige`.    
 Since it holds **all** of the subsections and messages used by prestiges.  
 [This section, its messages and its subsections may also used in prestiges.yml by each individual prestige](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#message-me).
 ***
