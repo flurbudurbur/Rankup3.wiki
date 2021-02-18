@@ -7,7 +7,7 @@ Where config placeholders can be used, all PlaceholderAPI placeholders can be us
 | `{RANK}` | `next` | The rank the player is ranking up to.
 | `{FROM}` | `from` | The player's current prestige level.
 | `{TO}` | `to` | The player's next prestige level.
-| `{OLD_RANK_NAME} | `display-name` | The `display-name` for the current rank.
+| `{OLD_RANK_NAME}` | `display-name` | The `display-name` for the current rank.
 | `{RANK_NAME}` | `display-name` | The `display-name` for the next rank.
 | `{MONEY}` | N/A | The money requirement of the rankup or prestige.
 | `{MONEY_NEEDED}` | N/A | The amount more money a player needs to rankup or prestige.
